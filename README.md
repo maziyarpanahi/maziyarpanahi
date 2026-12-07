@@ -61,8 +61,8 @@ I created **[OpenMed](https://openmed.life/)**: open-source medical AI that runs
 </p>
 
 <p align="center">
-  <a href="https://user-badge.committers.top/france_private/maziyarpanahi">
-    <img alt="Rank in France" src="https://user-badge.committers.top/france_private/maziyarpanahi.svg">
+  <a href="https://user-badge.committers.top/france/maziyarpanahi">
+    <img alt="Rank in France" src="https://user-badge.committers.top/france/maziyarpanahi.svg">
   </a>
 </p>
 
