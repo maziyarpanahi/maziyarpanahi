@@ -4,35 +4,35 @@
     "OpenMed"
   ],
   "profile_url": "https://huggingface.co/MaziyarPanahi",
-  "updated_at": "2026-12-09T17:53:46Z",
+  "updated_at": "2026-12-10T19:38:16Z",
   "totals": {
-    "models": 5132,
+    "models": 5133,
     "datasets": 87,
-    "downloads_all_time": 962046494,
-    "downloads_30d": 44341584,
+    "downloads_all_time": 963644641,
+    "downloads_30d": 45574511,
     "likes": 1613,
-    "followers": 6185
+    "followers": 6188
   },
   "display": {
-    "models": "5,132",
+    "models": "5,133",
     "datasets": "87",
-    "downloads_all_time": "962M",
-    "downloads_30d": "44.3M",
+    "downloads_all_time": "964M",
+    "downloads_30d": "45.6M",
     "likes": "1,613",
-    "followers": "6,185"
+    "followers": "6,188"
   },
   "per_account": {
     "MaziyarPanahi": {
       "models": 2820,
       "datasets": 61,
-      "downloads_all_time": 416764000,
-      "downloads_30d": 5474579
+      "downloads_all_time": 416917951,
+      "downloads_30d": 5605964
     },
     "OpenMed": {
-      "models": 2312,
+      "models": 2313,
       "datasets": 26,
-      "downloads_all_time": 545282494,
-      "downloads_30d": 38867005
+      "downloads_all_time": 546726690,
+      "downloads_30d": 39968547
     }
   },
   "top_models": [
@@ -41,7 +41,7 @@
       "name": "Mistral-7B-Instruct-v0.3-GGUF",
       "owner": "MaziyarPanahi",
       "url": "https://huggingface.co/MaziyarPanahi/Mistral-7B-Instruct-v0.3-GGUF",
-      "downloads_all_time": 14457941,
+      "downloads_all_time": 14460688,
       "downloads_display": "14.5M",
       "likes": 147
     },
@@ -50,7 +50,7 @@
       "name": "Meta-Llama-3-8B-Instruct-GGUF",
       "owner": "MaziyarPanahi",
       "url": "https://huggingface.co/MaziyarPanahi/Meta-Llama-3-8B-Instruct-GGUF",
-      "downloads_all_time": 13165061,
+      "downloads_all_time": 13167689,
       "downloads_display": "13.2M",
       "likes": 106
     },
@@ -59,7 +59,7 @@
       "name": "Llama-3-8B-Instruct-32k-v0.1-GGUF",
       "owner": "MaziyarPanahi",
       "url": "https://huggingface.co/MaziyarPanahi/Llama-3-8B-Instruct-32k-v0.1-GGUF",
-      "downloads_all_time": 12809335,
+      "downloads_all_time": 12811926,
       "downloads_display": "12.8M",
       "likes": 59
     },
@@ -68,7 +68,7 @@
       "name": "Phi-3.5-mini-instruct-GGUF",
       "owner": "MaziyarPanahi",
       "url": "https://huggingface.co/MaziyarPanahi/Phi-3.5-mini-instruct-GGUF",
-      "downloads_all_time": 12508099,
+      "downloads_all_time": 12510879,
       "downloads_display": "12.5M",
       "likes": 34
     },
@@ -77,7 +77,7 @@
       "name": "gemma-2-2b-it-GGUF",
       "owner": "MaziyarPanahi",
       "url": "https://huggingface.co/MaziyarPanahi/gemma-2-2b-it-GGUF",
-      "downloads_all_time": 12408926,
+      "downloads_all_time": 12411454,
       "downloads_display": "12.4M",
       "likes": 15
     },
@@ -86,7 +86,7 @@
       "name": "WizardLM-2-7B-GGUF",
       "owner": "MaziyarPanahi",
       "url": "https://huggingface.co/MaziyarPanahi/WizardLM-2-7B-GGUF",
-      "downloads_all_time": 12388377,
+      "downloads_all_time": 12390823,
       "downloads_display": "12.4M",
       "likes": 83
     }
