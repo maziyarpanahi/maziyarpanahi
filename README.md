@@ -26,12 +26,12 @@ I created **[OpenMed](https://openmed.life/)**: open-source medical AI that runs
 
 | 🤗 Hugging Face | [MaziyarPanahi](https://huggingface.co/MaziyarPanahi) | [OpenMed](https://huggingface.co/OpenMed) |
 | --- | ---: | ---: |
-| **Models published** | 2,820 | 2,317 |
+| **Models published** | 2,820 | 2,318 |
 | **Datasets published** | 61 | 26 |
-| **Downloads, all time** | **418M** | **554M** |
+| **Downloads, all time** | **418M** | **555M** |
 | **Downloads, last 30 days** | 5.1M | 41.7M |
 
-<sub>6,204 followers · 1,613 likes received across both · [OpenMed](https://openmed.life/) is an open-source project I created, built in the open with its contributors.</sub>
+<sub>6,206 followers · 1,613 likes received across both · [OpenMed](https://openmed.life/) is an open-source project I created, built in the open with its contributors.</sub>
 
 **Most downloaded, all time**
 

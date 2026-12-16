@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300"
      width="1200" height="300" role="img"
-     aria-label="Maziyar Panahi - Building on-device Medical AI. 5,137 models, 971M downloads all time, 6,204 followers on Hugging Face.">
+     aria-label="Maziyar Panahi - Building on-device Medical AI. 5,138 models, 973M downloads all time, 6,206 followers on Hugging Face.">
   <title>Maziyar Panahi - Building on-device Medical AI</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -61,11 +61,11 @@
     <line x1="740" y1="62" x2="740" y2="186" stroke="#4a3c31" stroke-width="1"/>
     <text class="section" x="770" y="84">HUGGING FACE</text>
     <g>
-    <text class="stat-value" x="808" y="142" text-anchor="middle">5,137</text>
+    <text class="stat-value" x="808" y="142" text-anchor="middle">5,138</text>
     <text class="stat-label" x="808" y="170" text-anchor="middle">MODELS</text>
-    <text class="stat-value" x="968" y="142" text-anchor="middle">971M</text>
+    <text class="stat-value" x="968" y="142" text-anchor="middle">973M</text>
     <text class="stat-label" x="968" y="170" text-anchor="middle">DOWNLOADS · ALL TIME</text>
-    <text class="stat-value" x="1108" y="142" text-anchor="middle">6,204</text>
+    <text class="stat-value" x="1108" y="142" text-anchor="middle">6,206</text>
     <text class="stat-label" x="1108" y="170" text-anchor="middle">FOLLOWERS</text>
     </g>
 
