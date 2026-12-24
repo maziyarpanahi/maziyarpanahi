@@ -28,8 +28,8 @@ I created **[OpenMed](https://openmed.life/)**: open-source medical AI that runs
 | --- | ---: | ---: |
 | **Models published** | 2,820 | 2,322 |
 | **Datasets published** | 61 | 26 |
-| **Downloads, all time** | **418M** | **565M** |
-| **Downloads, last 30 days** | 4.1M | 41.5M |
+| **Downloads, all time** | **418M** | **566M** |
+| **Downloads, last 30 days** | 4.2M | 41.4M |
 
 <sub>6,220 followers · 1,613 likes received across both · [OpenMed](https://openmed.life/) is an open-source project I created, built in the open with its contributors.</sub>
 
@@ -37,14 +37,14 @@ I created **[OpenMed](https://openmed.life/)**: open-source medical AI that runs
 
 | Model | Downloads | Likes |
 | --- | ---: | ---: |
-| [MaziyarPanahi/Mistral-7B-Instruct-v0.3-GGUF](https://huggingface.co/MaziyarPanahi/Mistral-7B-Instruct-v0.3-GGUF) | 14.5M | 149 |
+| [MaziyarPanahi/Mistral-7B-Instruct-v0.3-GGUF](https://huggingface.co/MaziyarPanahi/Mistral-7B-Instruct-v0.3-GGUF) | 14.5M | 150 |
 | [MaziyarPanahi/Meta-Llama-3-8B-Instruct-GGUF](https://huggingface.co/MaziyarPanahi/Meta-Llama-3-8B-Instruct-GGUF) | 13.2M | 105 |
 | [MaziyarPanahi/Llama-3-8B-Instruct-32k-v0.1-GGUF](https://huggingface.co/MaziyarPanahi/Llama-3-8B-Instruct-32k-v0.1-GGUF) | 12.8M | 59 |
 | [MaziyarPanahi/Phi-3.5-mini-instruct-GGUF](https://huggingface.co/MaziyarPanahi/Phi-3.5-mini-instruct-GGUF) | 12.5M | 34 |
 | [MaziyarPanahi/gemma-2-2b-it-GGUF](https://huggingface.co/MaziyarPanahi/gemma-2-2b-it-GGUF) | 12.4M | 15 |
 | [MaziyarPanahi/WizardLM-2-7B-GGUF](https://huggingface.co/MaziyarPanahi/WizardLM-2-7B-GGUF) | 12.4M | 82 |
 
-<sub>Live from the <a href="https://huggingface.co/MaziyarPanahi">Hugging Face Hub API</a> · refreshed 23 December 2026</sub>
+<sub>Live from the <a href="https://huggingface.co/MaziyarPanahi">Hugging Face Hub API</a> · refreshed 24 December 2026</sub>
 <!-- HF-STATS:END -->
 
 ---
