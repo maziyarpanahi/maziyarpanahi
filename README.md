@@ -28,8 +28,8 @@ I created **[OpenMed](https://openmed.life/)**: open-source medical AI that runs
 | --- | ---: | ---: |
 | **Models published** | 2,820 | 2,328 |
 | **Datasets published** | 61 | 26 |
-| **Downloads, all time** | **419M** | **573M** |
-| **Downloads, last 30 days** | 3.3M | 41.1M |
+| **Downloads, all time** | **419M** | **575M** |
+| **Downloads, last 30 days** | 3M | 40.8M |
 
 <sub>6,236 followers · 1,615 likes received across both · [OpenMed](https://openmed.life/) is an open-source project I created, built in the open with its contributors.</sub>
 
@@ -44,7 +44,7 @@ I created **[OpenMed](https://openmed.life/)**: open-source medical AI that runs
 | [MaziyarPanahi/gemma-2-2b-it-GGUF](https://huggingface.co/MaziyarPanahi/gemma-2-2b-it-GGUF) | 12.4M | 15 |
 | [MaziyarPanahi/WizardLM-2-7B-GGUF](https://huggingface.co/MaziyarPanahi/WizardLM-2-7B-GGUF) | 12.4M | 82 |
 
-<sub>Live from the <a href="https://huggingface.co/MaziyarPanahi">Hugging Face Hub API</a> · refreshed 29 December 2026</sub>
+<sub>Live from the <a href="https://huggingface.co/MaziyarPanahi">Hugging Face Hub API</a> · refreshed 30 December 2026</sub>
 <!-- HF-STATS:END -->
 
 ---
